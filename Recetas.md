@@ -1,4 +1,4 @@
 # Recetas
 
-## Pollo a la naranja
+[Pollo a la naranja]("./pollo_a_la_naranja.md")
 
